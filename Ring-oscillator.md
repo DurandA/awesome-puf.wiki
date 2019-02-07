@@ -1,0 +1,2 @@
+* [Mystery FPGA Circuit Feels the Pressure](https://hackaday.com/2015/09/27/mystery-fpga-circuit-feels-the-pressure/)
+* [Ring oscillator fails with NextPNR](https://github.com/YosysHQ/nextpnr/issues/203)
