@@ -1,0 +1,11 @@
+# SoC builder
+
+* [MiSoC](https://github.com/m-labs/misoc)
+* [LiteX](https://github.com/enjoy-digital/litex)
+  * [LiteX-Boards](https://github.com/litex-hub/litex-boards)
+  * [TinyFPGA LiteX](https://github.com/kekiefer/tinyfpga-litex)
+* [HeavyX](https://git.m-labs.hk/M-Labs/HeavyX/src/branch/master)
+* [PicoSoC](https://github.com/cliffordwolf/picorv32/tree/master/picosoc)
+  * [`TinyFPGA-BX/examples/picosoc`](https://github.com/tinyfpga/TinyFPGA-BX/tree/master/examples/picosoc)
+* [FuseSoC](https://github.com/olofk/fusesoc)
+* [f32c](https://github.com/f32c/f32c)
