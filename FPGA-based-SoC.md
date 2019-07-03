@@ -11,3 +11,4 @@
 * [FuseSoC](https://github.com/olofk/fusesoc)
 * [f32c](https://github.com/f32c/f32c)
 * [gizmotron](https://github.com/zignig/gizmotron)
+* [whitequark’s simple SoC in Migen](https://lab.whitequark.org/notes/2016-10-19/implementing-a-simple-soc-in-migen/)
