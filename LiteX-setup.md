@@ -3,6 +3,7 @@
 2. Install Migen/LiteX and the LiteX's cores:
 ```sh
 $ pip install git+https://github.com/m-labs/migen.git
+$ pip install git+https://github.com/litex-hub/pythondata-software-compiler_rt.git
 $ pip install git+https://github.com/enjoy-digital/litex.git
 $ pip install git+https://github.com/litex-hub/litex-boards.git
 $ pip install git+https://github.com/enjoy-digital/litedram.git
