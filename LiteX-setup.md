@@ -17,6 +17,7 @@ $ export PATH=$PATH:$PWD/riscv64-unknown-elf-gcc-8.1.0-2019.01.0-x86_64-linux-ub
 4. Build the target of your board...:
 ```sh
 $ python -m litex_boards.community.targets.ecp5_evn --cpu-type vexriscv --cpu-variant=lite --x5-clk-freq 50000000 --gateware-toolchain=trellis
+$ cd gateware && sh build_top.sh
 ```
 5. Program the gateware to the FPGA:
 ```sh
